@@ -2,6 +2,16 @@
 
 JTorch is a PyTorch-style tensor, autograd and neural-network library in pure Java (JDK 25). It targets exact PyTorch semantics for shapes, strides, views and gradients, with a dependency-free CPU reference backend and optional native/GPU backends planned through the Foreign Function & Memory API instead of JNI.
 
+## Screenshots
+
+The TensorLab training workbench after five epochs on the synthetic digit classifier:
+
+![TensorLab training workbench](assets/screenshots/tensorlab-training-loss.png)
+
+Vision Inspector classifying an image with the compact fixture model:
+
+![Vision Inspector](assets/screenshots/vision-inspector.png)
+
 ## Features
 
 - Dense strided CPU and meta tensors for `float32`, `float64`, `int32`, `int64`, `bool`, and `complex64`/`complex128` (FFT), with shared-storage views and exact `int64` arithmetic.
